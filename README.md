@@ -111,4 +111,8 @@ To demonstrate how Machine Learning can be used to analyze academic data and est
 
 ### Dashboard
 
-![Student Performance Prediction Dashboard](screenshots/dashboard.png.png)
+![Dashboard](screenshots/dashboard.png.png)
+
+### Prediction Interface
+
+![Prediction Interface](screenshots/prediction.png.png)
