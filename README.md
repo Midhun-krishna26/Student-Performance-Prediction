@@ -105,3 +105,10 @@ GitHub: https://github.com/Midhun-krishna26
 ## 🎯 Project Objective
 
 To demonstrate how Machine Learning can be used to analyze academic data and estimate student performance.
+
+
+## 📸 Project Screenshots
+
+### Dashboard
+
+![Student Performance Prediction Dashboard](screenshots/dashboard.png.png)
