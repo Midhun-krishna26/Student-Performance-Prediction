@@ -2,6 +2,10 @@
 
 An AI-powered web application that predicts student final grades using Machine Learning and Python.
 
+## 🌐 Live Demo
+
+[Click here to use the application](https://ai-student-result-prediction.streamlit.app/)
+
 ## 📌 About the Project
 
 The Student Performance Prediction System uses a Random Forest Regression model to estimate students' final academic grades based on their previous academic performance and study-related information.
@@ -105,7 +109,6 @@ GitHub: https://github.com/Midhun-krishna26
 ## 🎯 Project Objective
 
 To demonstrate how Machine Learning can be used to analyze academic data and estimate student performance.
-
 
 ## 📸 Project Screenshots
 
